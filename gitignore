@@ -1,0 +1,26 @@
+# ===========================
+# NEVER commit these files!
+# ===========================
+
+# Google OAuth credentials (download from Google Cloud Console)
+credentials.json
+
+# Auto-generated auth token — created after first login
+token.pickle
+token.json
+
+# Output files
+gmail_search_queries.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
